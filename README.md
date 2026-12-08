@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 02.12.2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -94,8 +94,14 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="805" height="787" alt="Screenshot 2026-12-08 173746" src="https://github.com/user-attachments/assets/d534b0f5-87fb-43c3-9868-45d40d5e9515" />
 •	show ip route<br>
+<img width="781" height="372" alt="Screenshot 2026-12-08 173759" src="https://github.com/user-attachments/assets/4d8d5098-d738-4f95-8705-b638de1ce490" />
+<img width="861" height="347" alt="Screenshot 2026-12-08 173811" src="https://github.com/user-attachments/assets/5b5f0d45-c0b4-47d5-9ad7-ab2d57d74cad" />
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="701" height="642" alt="Screenshot 2026-12-08 173827" src="https://github.com/user-attachments/assets/01dc53e3-161b-48aa-aa99-61a21a1253af" />
+<img width="1042" height="680" alt="Screenshot 2026-12-08 173903" src="https://github.com/user-attachments/assets/c4a0f5d9-21ac-4080-9492-f1e6f84656f6" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
